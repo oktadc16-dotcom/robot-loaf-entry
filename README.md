@@ -18,7 +18,7 @@ finished bread, reads in one glance.
 - **The full story in frame** — flour sack, risen dough bowl, proofing
   buns and rolling pin show where the bread came from.
 - **Character charm** — apron with a heart pocket, flour-dusted mitts,
-  blissful closed-eye smile on the face screen.
+  and a cyan pixel-LED smile glowing on the dark face screen.
 - **Craft** — warm oven light against teal cabinetry, golden crusts as
   the brightest shapes, readable at phone size.
 
