@@ -1,31 +1,26 @@
-# One Image: A Friendly Robot Trying to Bake Bread
+# Fresh Out of the Oven: One Tiny Robot, Five Golden Loaves
 
 [![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/oktadc16-dotcom/robot-loaf-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/oktadc16-dotcom/robot-loaf-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-A tiny, earnest kitchen robot — dusted in flour, chef hat slipping —
-hugs a hilariously lopsided sourdough loaf almost bigger than itself:
-one side puffed huge and golden, the other slumped flat and drooping
-over its arm. Eyes squeezed shut, grin enormous, knees buckling under
-the weight: the pride is total, the bread is a disaster, and that gap
-is the joke.
+A tiny kitchen robot in a heart-pocket apron and oversized red-check
+oven mitts pulls a steaming tray of five golden loaves straight out of
+a glowing open oven. Flour dusts its head and mitts, a bowl of risen
+dough and proofing buns wait on the counter, and its face-screen eyes
+curve into a delighted smile: the whole bake, from dough to oven to
+finished bread, reads in one glance.
 
 ## Why this scene
 
-- **On subject at a glance** — tiny robot, flour dusting, proud hold,
-  lopsided sourdough: every element of the brief is in the silhouette.
-- **One comic idea** — immense pride versus a visibly failed loaf,
-  with no clutter competing for attention.
-- **Character charm** — blissful closed eyes, flour handprint on the
-  belly, slipping chef hat, braced little feet.
-- **Craft** — warm morning kitchen light, simple cream-and-sage
-  backdrop, the loaf's golden crust against the robot's pale shell.
-
-Two candidate scenes were generated and compared; the first (robot
-cheering beside the loaf on a tray) was rejected because the brief
-asks for the robot *holding* the loaf. This version puts the loaf in
-its arms, trophy-style.
+- **Baking, unmistakably** — open glowing oven, tray halfway out,
+  steam rising off five scored golden loaves: the action is the image.
+- **The full story in frame** — flour sack, risen dough bowl, proofing
+  buns and rolling pin show where the bread came from.
+- **Character charm** — apron with a heart pocket, flour-dusted mitts,
+  blissful closed-eye smile on the face screen.
+- **Craft** — warm oven light against teal cabinetry, golden crusts as
+  the brightest shapes, readable at phone size.
 
 ## Run it
 

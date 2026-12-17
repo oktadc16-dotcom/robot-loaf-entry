@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Write the entry picture: a tiny robot proudly holding its lopsided loaf.
+"""Write the entry picture: Fresh Out of the Oven — one tiny robot, five golden loaves.
 
-The scene is built around one comic contrast that reads at a glance:
-a flour-dusted kitchen robot, smaller than its own sourdough, hugging
-the loaf up like a trophy while one side of the bread droops flat.
+The scene shows the bake itself: a small apron-wearing kitchen robot in
+oversized oven mitts pulls a steaming tray of five golden loaves out of
+a glowing open oven, with risen dough and proofing buns on the counter.
 The picture ships in this repository as ``loaf.jpg`` (1024x1024 JPEG);
 this program validates it against the bounty gate and copies it to
 ``/output/entry.png`` exactly as judged.
